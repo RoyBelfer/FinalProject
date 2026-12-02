@@ -58,12 +58,27 @@
     <Reference Include="System.Xml" />
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="Model\AllergiesList.cs" />
+    <Compile Include="Model\Allergy.cs" />
     <Compile Include="Model\BaseEntity.cs" />
     <Compile Include="Model\Food.cs" />
     <Compile Include="Model\FoodLog.cs" />
     <Compile Include="Model\FoodLogList.cs" />
+    <Compile Include="Model\FoodsList.cs" />
     <Compile Include="Model\Goal.cs" />
+    <Compile Include="Model\GoalsList.cs" />
+    <Compile Include="Model\MealPlan.cs" />
+    <Compile Include="Model\MealPlansList.cs" />
+    <Compile Include="Model\Recipe.cs" />
+    <Compile Include="Model\RecipeFood.cs" />
+    <Compile Include="Model\RecipeFoodsList.cs" />
+    <Compile Include="Model\RecipesList.cs" />
     <Compile Include="Model\User.cs" />
+    <Compile Include="Model\UserAllergiesList.cs" />
+    <Compile Include="Model\UserAllergy.cs" />
+    <Compile Include="Model\UsersList.cs" />
+    <Compile Include="Model\WeightLog.cs" />
+    <Compile Include="Model\WeightLogList.cs" />
     <Compile Include="Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
   </ItemGroup>

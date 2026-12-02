@@ -6,7 +6,9 @@ using System.Threading.Tasks;
 
 namespace Model
 {
-    public class BaseEntity
+    public abstract class BaseEntity
     {
+        private int id;
+        public int Id { get => id; set => id = value; }
     }
 }
